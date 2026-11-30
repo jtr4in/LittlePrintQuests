@@ -1,4 +1,4 @@
-// The occasion and age guides for the ideas pages (built by scripts/idea-pages.js): birthday, Thanksgiving, Christmas Eve, New Year’s Eve, snow day and
+// The occasion and age guides for the ideas pages (built by scripts/idea-pages.js): birthday, Thanksgiving, Christmas Eve, New Year’s Eve, snow day, grandparents’ visit, sleepover and
 // classroom hunts, and hunts for little and big kids. Clues are either ids from the riddle library
 // (src/generator/spots.js) or written here as { label, riddle: [line, line], tip } when the spots are
 // party, holiday or classroom ones the library doesn't have; pic is the picture hint on the free printable. Section bodies are HTML; links in them are written
@@ -375,6 +375,57 @@ const GUIDES = [
       ['What can grandparents do with grandkids on a visit?', 'Start with a scavenger hunt that ends in a box of things to do together, then settle in with card games, baking, a jigsaw puzzle and story time. Asking grandparents about their childhood at each stop turns the hunt into family stories.'],
       ['Can grandparents do a scavenger hunt over a video call?', 'Yes. A parent hides the cards around the house, the grandparent reads each rhyme on the call, and the kids run back to the screen with every card they find.'],
       ['Can a 3 year old do a grandparents scavenger hunt?', 'Yes. A grandparent reads the rhymes out loud, and the free printable has a picture of the hiding spot on every card so little ones can find it themselves.'],
+    ],
+  },
+  {
+    slug: 'sleepover-scavenger-hunt',
+    group: 'occasion',
+    short: 'Sleepover hunt',
+    title: 'Sleepover Scavenger Hunt for Kids: Free Flashlight Hunt Clues and Printable',
+    description: 'A sleepover scavenger hunt for kids ages 3 to 8: 8 free rhyming clues for a flashlight hunt in the dark, a sleepover box to find at the end and a free printable.',
+    h1: 'Sleepover scavenger hunt for kids',
+    lede: 'The friends are here, the sleeping bags are in a pile and nobody is anywhere near sleepy. This hunt gives the evening a plan: the first clues lead to popcorn and the movie, then the lights go off and the rest of the trail is a flashlight hunt that ends at the pillows, teeth brushed and ready to settle down.',
+    cta: [{ theme: 'agent' }, 'Make a personalized flashlight mission'],
+    clueIntro: 'Hide each clue at the answer to the clue before it while the kids are busy with dinner or a game. The first three are found with the lights on; after the flashlight stop, turn off the big lights and hunt by flashlight.',
+    clues: [
+      { label: 'Shoe pile', pic: '👟', riddle: ['Your friends have arrived and the fun has begun,', 'Look by the shoe pile, then off you all run!'], tip: 'Under a shoe in the pile by the front door' },
+      { label: 'Popcorn bowl', pic: '🍿', riddle: ['A bowl full of popcorn is perfect tonight,', 'Look by the popcorn bowl, crunchy and light!'], tip: 'Under the empty popcorn bowl on the table; popcorn only for kids 4 and up' },
+      { label: 'Remote', pic: '📺', riddle: ['Who picks the movie? Let’s all take a vote,', 'Look under the remote, you’ll find a small note!'], tip: 'Under the TV remote, or in the case of tonight’s movie' },
+      { label: 'Flashlights', pic: '🔦', riddle: ['The big lights go off and it’s dark in the hall,', 'Look by the flashlights, there’s one for you all!'], tip: 'In a basket of flashlights, one for each kid; big lights off from here on' },
+      { label: 'Sleeping bag', pic: '🏕️', riddle: ['A sleeping bag rolled up as tight as can be,', 'Unroll it and look inside, what do you see?'], tip: 'Rolled up inside a sleeping bag on the floor' },
+      { label: 'Blanket fort', pic: '⛺', riddle: ['Some blankets, some chairs, and a fort’s in the room,', 'Crawl into the fort, shine your light through the gloom!'], tip: 'Pinned to the ceiling blanket inside a fort built from chairs and blankets' },
+      { label: 'Toothbrush', pic: '🪥', riddle: ['Before we get sleepy there’s one thing to do,', 'Look by your toothbrush, it’s holding a clue!'], tip: 'Tucked in the toothbrush cup in the bathroom' },
+      { label: 'Pillow pile', pic: '🛏️', riddle: ['You searched in the dark and you found every clue,', 'Look under the pillows, a treat waits for you!'], tip: 'The treasure: a sleepover box under the pillow pile' },
+    ],
+    sections: [
+      ['A hunt for a whole group', `<p>Most hunts are made for one kid. At a sleepover there are three or four, all wanting to read the card and all running for the next spot at once. A few small rules keep it fun for everyone:</p>
+<ul class="tips">
+<li><b>Take turns reading.</b> Hand the cards out in order, one per kid, so everyone reads a rhyme out loud. Non-readers get a grown-up to whisper it to them first.</li>
+<li><b>Whoever finds it doesn’t read it.</b> The finder hands the card to the next kid in line, so the fastest runner doesn’t get every turn.</li>
+<li><b>Mixed ages work in pairs.</b> Team a big kid with a little one: the big kid reads, the little one shines the flashlight and does the finding.</li>
+<li><b>Lights on to start.</b> The first three stops are easy and bright, so everyone learns how the game works before it gets dark.</li>
+</ul>`],
+      ['Hunting safely in the dark', `<p>The flashlight part is the best part, and it only takes a minute to make it safe. Walk the trail with the lights off before the kids do.</p>
+<ul class="tips">
+<li><b>Clear the floor.</b> Pick up toys, cords and bags along the trail, and leave a night-light on in the hallway and bathroom.</li>
+<li><b>No stairs in the dark.</b> Keep the whole trail on one floor, and keep cards away from the kitchen and the stove.</li>
+<li><b>Kid-proof flashlights.</b> Use ones with screw-shut battery covers. Keep coin and button batteries well away from little kids: they are very dangerous if swallowed.</li>
+<li><b>Glow sticks for big kids only.</b> Skip them for anyone who still chews on things.</li>
+</ul>`],
+      ['What to put in the sleepover box', `<p>The treasure under the pillows is a small box of things for tonight and tomorrow morning, one of each for every kid:</p>
+<ul class="tips">
+<li>A small flashlight or book light to keep.</li>
+<li>A joke book or a stack of joke cards to read by flashlight.</li>
+<li>A sleep mask or a pair of fuzzy socks.</li>
+<li>A morning ticket: “Good for one pancake with sprinkles.”</li>
+<li>A card with each kid’s name for a pillowcase to sign before they go home.</li>
+</ul>`],
+      ['First sleepovers and little kids', '<p>Many kids are ready for a sleepover with friends somewhere around 6 to 8, and plenty aren’t yet. For younger kids, try a “late-over”: pajamas, the hunt and a movie, then picked up at bedtime. Or run the hunt as a family campout in the living room with cousins or siblings. A secret agent mission or a trip to outer space makes a great theme for the night, and a puppet show is the perfect wind-down. Our printed hunts have each kid’s name on every page and arrive by email in minutes.</p>{LINKS:secret-agent-scavenger-hunt=Secret Agent scavenger hunt,outer-space-scavenger-hunt=Outer Space scavenger hunt,puppet-theater-pretend-play=Puppet Theater pretend play,birthday-scavenger-hunt=Birthday party scavenger hunt,indoor-scavenger-hunt-for-a-house=Indoor hunt for a house}{CTA}'],
+    ],
+    faq: [
+      ['What do you do at a sleepover for kids?', 'Plan the evening in a few short parts: dinner, a game, popcorn and a movie, then a flashlight scavenger hunt that ends with teeth brushed and a treat under the pillows. A small surprise box helps everyone settle down for the night.'],
+      ['How do you do a flashlight scavenger hunt?', 'Give every kid a flashlight, turn off the big lights and hide rhyming clue cards along a cleared path on one floor, with a night-light on in the hallway. Each card leads to the next spot, and the last one leads to a small treasure.'],
+      ['Can a 3 year old do a sleepover scavenger hunt?', 'Yes, as a family campout or a late-over. A grown-up reads the rhymes out loud, and the free printable has a picture of the hiding spot on every card so little ones can find it themselves.'],
     ],
   },
 ];
